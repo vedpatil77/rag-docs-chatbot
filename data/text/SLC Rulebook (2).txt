@@ -1,0 +1,301 @@
+
+===== PAGE 1 =====
+Indian Institute of Technology Madras Chennai,
+India-600036
+Rulebook for
+Student Legislative Council
+===== PAGE 2 =====
+Table of Contents
+I. SLC Meetings
+II. Teams under the SLC Speaker
+1. Secretariat Team
+2. Public Policy Club
+III. Parliament Trip
+===== PAGE 3 =====
+I. SLC MEETINGS RULES AND PROCEDURE
+1) Convening Meetings
+A. SLC meetings shall be convened by the SLC Speaker, the dates of
+the meetings shall be informed to the Legislators at least a week in
+advance.
+B. In case the Legislators are not informed a week in advance, the
+so-convened SLC meeting will have to approve the meeting through a simple
+majority, failing which the SLC meeting shall automatically be considered
+Null and Void.
+C. An SLC meeting can also be convened by a 1/3rd of SLC
+Legislators by written application to the SLC Speaker. Section (1.a) applies
+here too.
+2) Agenda Points
+A. The Speaker shall call for an Agenda for an SLC meeting 7 days before the
+SLC meeting, the agenda point should be proposed by Legislators only.
+However, the suggestions from GSB shall be taken into consideration by
+the SLC Legislators.
+B. The agenda for the SLC meeting shall be finalised by the SLC, 4 days
+before the meeting. The Agenda shall be shared in the SLC Google Group.
+The Agenda shall be considered valid unless a simple majority of SLC
+members vote to change/modify the agenda.
+C. The Agenda shall be publicised at least 24 hours before the SLC meeting.
+D. Any point not on the Agenda shall be raised only if the SLC
+agrees to discuss the same through a simple majority.
+3) Official Correspondence and Text of SLC Debates
+A. The official correspondence of the SLC meeting shall be
+communicated with GSB within 48 hours of the SLC meeting.
+B. Text of SLC Debates shall be circulated within 21 days of the SLC
+meeting.
+===== PAGE 4 =====
+4) Attendance, Non-Transferable Vote and Disqualification
+A. Seeing that the dates of the SLC meeting are to be conveyed a week in
+advance, it is reasonable to expect all the SLC Legislators to attend all the
+meetings. In case a Legislator knows that he/she will be unable to attend the
+SLC meeting, he/she must inform the same to SLC Speaker within 3 days
+of the Speaker announcing the date.
+B. The Secretariat head shall take attendance at the start of every meeting.
+C. In General, the vote of a SLC Legislator is non-transferable, i.e. in case of
+absence, a proxy shall not be allowed to take part in the SLC meeting on a
+Legislator’s behalf. However, in case of special circumstances/
+unforeseeable events (the validity of which is to be decided at the Speaker’s
+discretion), the Legislator may nominate a member on his/her behalf to an
+SLC meeting. Such nominations shall not exceed 2 meetings in a given year.
+D. Any Legislator who remains absent for more than 50% of the meetings (the
+integer value to be determined by the ceiling function) shall automatically
+stand disqualified as an SLC Legislator. The same shall be conveyed by the
+Speaker to the Legislator and the GSB within a week.
+E. In case the concerned electorate wants to nominate another Legislator to SLC
+instead of the disqualified Legislator, it can do so if at least 25% of the
+electorate writes a signed letter to the Speaker. The Speaker shall take the
+necessary measures to facilitate this process. The Speaker shall confirm and
+inform the GSB about the nomination after having ensured the authenticity
+of the letter - a process that must be completed within a week of receiving
+the letter.
+===== PAGE 5 =====
+5) Speaking Time and Censure Motion
+A. Only those Legislators who are recognized by the Speaker shall talk in the
+SLC. Each Legislator can’t talk for more than 3 minutes at a stretch without
+the Speaker’s permission. Members of the GSB can speak only with the
+Speaker’s approval.
+B. The Speaker shall have the power to censure a Legislator for
+unparliamentary behaviour on the SLC floor. The Speaker shall provide
+justification for the same within a week. Three Censures in an academic
+year shall automatically lead to disqualification.
+C. The SLC has the power to Censure an Executive Council Member or the
+SLC Speaker for unconstitutional behaviour. This Censure Motion will
+have to be passed by 2/3
+rd of the Legislators. When the censure motion is
+against the SLC Speaker, the Deputy Speaker shall preside over the SLC
+meeting. The Deputy Speaker shall be selected from the Legislators by
+simple majority.
+6) Referendum
+A. Initiation: A referendum shall be initiated by the Speaker only if more than
+half the total strength of SLC, more than half the EC or more than 500
+members of the GSB ask for it through a signed memorandum addressed to
+the Speaker.
+B. Procedure: The Speaker shall conduct a referendum within 48
+hours of receipt of the memorandum.
+C. A referendum shall be considered valid if and only if more than one-third of
+the total GSB cast their vote and a motion shall be considered as passed
+only if a simple majority of these vote in favour of the motion.
+===== PAGE 6 =====
+II. TEAMS UNDER THE SPEAKER
+1. SECRETARIAT TEAM
+A. Purpose
+The Student Legislative Council's (SLC) Secretariat serves as the SLC's
+administrative backbone and support structure, ensuring that it runs smoothly. It is
+essential for streamlining the legislative procedure and helping the Speaker do
+their duties.
+B. Responsibilities of the Secretariat team
+The Student Legislative Council Secretariat, under the leadership and guidance of
+the Speaker, is in charge of looking after the publicity and facilities requirements
+of the Student Legislative Council and its committees. In addition, the Secretariat
+shall carry out those duties and responsibilities that are assigned to it by the
+Speaker insofar as it relates to fulfilling the Speaker’s constitutional obligations.
+C. Composition
+1.Head of Secretariat
+2.Four Deputy Head of Secretariat
+2. Five Deputy Head of Secretariat
+• Deputy HoS: Documentation and SLC committee Affairs (2)
+• This vertical shall be responsible for documenting
+the proceedings of the meeting, including recording
+minutes, tracking attendance, and compiling reports and
+resolutions passed during the session.
+• They shall also coordinate and assist the SLC
+committees (Standing Committees and Ad-Hoc
+committees) in drafting reports, legislations, review files,
+etc.
+• They shall also be responsible for smooth conduct of the
+business of the SLC meetings and provide support to the
+Speaker and other members by clarifying rules and procedures,
+assisting with parliamentary inquiries, and addressing any
+===== PAGE 7 =====
+technical issues that may arise during the meeting.
+• Deputy HoS: Events and Outreach(1)
+• This vertical shall be responsible in assisting the
+speaker to execute the events like IITM Youth Parliament,
+orientation sessions for the PGs and UGs, leadership
+workshop for the legislators, etc.
+• The vertical shall also be responsible in ideating
+various events that could foster GSB participation in
+governance and politics.
+• They shall also be responsible to oversee the logistics of
+the Parliament trip. The work division for the same shall be
+decided upon by the Speaker in consultation with the Head of
+Secretariat and Public Policy Club.
+• Deputy HoS: Media, Design and Publicity(1)
+• This vertical shall be responsible for handling the media,
+design, and publicity for the GSB to enhance the GSB's
+awareness of the activities done by the SLC and the legislations
+taken up for the discussion.
+• The social media handles and the Secretariat mail
+account shall be handled by this vertical, and will be
+responsible for proactive updates on social media accounts
+and relevant communication through the Secretariat’s
+official account
+• This vertical shall also be responsible for
+Designing the Quarterly SLC Newsletter.
+• Deputy HoS: Web Operations and Technical Affairs(1)
+• This vertical shall be responsible for deploying the Website of
+Student Legislative Council and maintaining it over the tenure.
+• Publicity of the SLC Website will fall under this vertical
+and they will collaborate with Media, Design and Publicity
+Vertical for the same.
+4. Coordinators (4-5) under each vertical
+4.Coordinators (4-5) under each DHoS
+===== PAGE 8 =====
+D. Selection
+The Head of Secretariat shall be appointed by the Speaker subject to ratification
+by the Student Legislative Council. The Head of Secretariat shall in turn appoint
+the Deputy Head of Secretariat and coordinators in consultation with the
+Speaker.
+E. Term of Office
+Each member shall have a term of office of one year.
+F. Eligibility
+The eligibility of the members of the Public Policy Club shall be as follows:
+A. No Academic or Hostel disciplinary actions
+B. A minimum CGPA of 6.5
+C. On-campus resident
+D. No U/W grade
+E. No C-Cash proceedings
+G. Removal Procedure
+If a Head/Deputy Head/Coordinator is found performing way below expectations,
+the Head shall issue a warning, if the said complaint is on the Head, the Speaker
+shall issue a warning. If the performance does not improve within a span of two
+weeks, the said individual shall be removed from the team, in consultation with
+the Speaker. The report on the same shall be prepared by the concerned punitive
+authority.
+H. Resignation of members of the Secretariat
+Members of the Student Legislative Council Secretariat may tender their resignation
+by writing to the Speaker. A member shall have resigned from the Secretariat once
+all financial transactions carried out by him/her have been settled and the same is
+notified to the Student Legislative Council by the Speaker.
+===== PAGE 9 =====
+2. PUBLIC POLICY CLUB
+A. Purpose
+The Public Policy Club falls under the SLC Speaker's jurisdiction. The club aims to
+establish an environment conducive to facilitating intellectually stimulating parleys
+on contemporary policy. The Club is directly accountable to the SLC speaker. With
+an unwavering commitment to innovative policy solutions, the club serves as a
+catalyst for positive change, actively influencing policy discourse and driving
+socio-economic development at institute as well as national level. The Public
+Policy Club at IIT Madras envisions a transformative platform that critically
+interweaves academia and policy formulation, benefiting the General Student Body
+(GSB). By fostering a culture of critical thinking and evidence-based
+decision-making, the club empowers members to become effective policymakers
+and advocates. Through engaging dialogues and interdisciplinary collaboration, it
+cultivates a deep understanding of pressing socio-political issues. Organising
+seminars, workshops, and conferences, the club bridges the gap between theory and
+practice, facilitating meaningful discussions with policymakers, practitioners, and
+experts.
+B. Responsibilities of the Public Policy Club
+• a. Policy Education and Training: Workshops and Skill-Building
+Sessions: To improve members' comprehension of policy-making
+processes, research methodologies, critical analysis, and effective
+communication, the club holds workshops and training sessions.
+• b. Policy Debates and Discussions: The group hosts debates and
+discussions on current policy problems, giving members a forum to voice
+their thoughts, have a productive conversation, and develop their critical
+thinking abilities.
+• c. Analysing Policy Proposals: The club evaluates policy proposals
+and their potential impact on the student community, providing
+thoughtful analysis and recommendations to the SLC.
+• d. The Public Policy Club actively tries to collaborate with other
+student groups and organisations that have a similar focus on public
+policy or related subjects.
+===== PAGE 10 =====
+• e. Reporting and Accountability: The Public Policy Club shall provide
+regular reports on its activities and achievements to the SLC. The team is
+responsible for documenting and summarising club activities,
+participation, and outcomes. This information shall be presented at
+designated SLC meetings or as requested by the Speaker or relevant
+standing committees.
+C. Composition
+Heads (Maximum of 2)
+Vice-Heads (Policy Operations, Events and Operations, Capacity Building)
+Associates (Maximum of 8)
+D. Selection
+The heads of the Public Policy Club shall be appointed by the Speaker subject to
+ratification by the Student Legislative Council. The club heads shall in turn appoint
+vice heads and coordinators in consultation with the Speaker.
+E. Term of Office
+Each member shall have a term of office of one year.
+F. Eligibility
+The eligibility of the members of the Public Policy Club shall be as follows:
+A. No Academic or Hostel disciplinary actions
+B. A minimum CGPA of 6.5
+C. On-campus resident
+D. No U/W grade
+E. No C-Cash proceedings
+G. Removal Procedure
+If a Head/Vice-Head/associate is found performing way below expectations, the
+Head shall issue a warning, if the said complaint is on the Head, the Speaker
+shall issue a warning. If the performance does not improve within a span of two
+weeks, the said individual shall be removed from the team, in consultation with
+the Speaker. The report on the same shall be prepared by the concerned punitive
+===== PAGE 11 =====
+authority.
+H. Resignation of members of the Public Policy Club
+Members of the Public Policy Club may tender their resignation by writing to the
+Speaker. A member shall have resigned from the club once all financial
+transactions carried out by him/her have been settled and the same is notified to
+the Student Legislative Council by the Speaker.
+III. PARLIAMENT TRIP
+A. Purpose
+A student delegation trip to the Parliament of India would be conducted under
+the purview of the Speaker, the Student Legislative Council Secretariat Team
+and the Public Policy Club. The trip would be held during the winter session
+of the Parliament which coincides with the student’s winter break. The trip
+would comprise a visit to the Parliament during session, meetings with
+Ministers and Members of Parliament, sessions and/or workshops with think
+tanks and NGOs and a social awareness visit. The aim of the trip would be to
+educate the General Student Body on topics of governance, policy and
+politics and encourage the delegation to foster the same level of discussion in
+the student governance ecosystem of the institute.
+B. Composition of Delegation:
+The delegation would comprise members of the Executive Council members,
+Legislators from Student Legislative Council, FAC, T5E, SECC
+Commissioners, Organising Committee members selected from SLC
+Secretariat Team and Public Policy Club, FAC, T5E, SECC, and selected
+delegates from the General Student Body.
+C. Selection of Delegates:
+a. Delegates from the Organising Committee (SLC Secretariat Team and
+Public Policy Club) shall be selected by the SLC Speaker in
+consultation with the SLC Faculty Advisor.
+b. Members of the Executive Council shall be invitee members of the trip.
+c. The SECC Chief Commissioner shall be an invitee member and, in
+case of absence, may nominate one of the Commissioners.
+d. The T5E Executive Editors shall be an invitee member and, in case of
+===== PAGE 12 =====
+absence, may nominate one of the Editors.
+e. A seat quota shall be reserved for SLC Legislators. elected by the
+electorate.
+f. The attendance of SLC Legislators in SLC meetings shall be
+considered in determining eligibility under the legislator quota.
+g. There shall be a maximum cap on the number of seats reserved for
+SLC Legislators; in such cases, legislators shall also undergo the
+application and interview process, if required.
+h. Delegates from the General Student Body (GSB) shall be selected
+through an application process, followed by an interview conducted by
+the SLC Faculty Advisor or a faculty committee constituted by the
+Dean of Students.
+i. A women’s quota shall be maintained in the delegation, to be decided
+by the SLC Faculty Advisor or the faculty committee constituted by
+the Dean of Students.
+j. The UG–PG proportion in the delegation shall be decided based on the
+applications received from each

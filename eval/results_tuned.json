@@ -1,0 +1,967 @@
+{
+  "label": "clean_800_150",
+  "model": "gemini-3.5-flash-lite",
+  "top_k": 5,
+  "institute_filter": false,
+  "answerable_count": 16,
+  "trap_count": 5,
+  "retrieval_recall_at_k": 1.0,
+  "citation_accuracy": 0.9375,
+  "answer_accuracy": 1.0,
+  "trap_refusal_rate": 1.0,
+  "overall_pass_rate": 1.0,
+  "results": [
+    {
+      "id": "q01",
+      "type": "answerable",
+      "institute": "IIT Kanpur",
+      "question": "At IIT Kanpur, what happens if a student is found in possession of a cell phone or electronic gadget during an examination?",
+      "expected_source": "Office_order_Code_of_Conduct_405.pdf",
+      "expected_page": 1,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model answer accurately captures both key consequences (exam cancellation and disciplinary proceedings) specified in the reference answer.",
+      "refused": false,
+      "answer": "At IIT Kanpur, if a student is found in possession of a cell phone or electronic gadget(s) during an examination, their exam will be cancelled, and disciplinary proceedings will be initiated against them (Source: Office_order_Code_of_Conduct_405.pdf, p.1).",
+      "retrieved": [
+        {
+          "source_file": "Office_order_Code_of_Conduct_405.pdf",
+          "page": 1,
+          "institute": "IIT Kanpur",
+          "similarity": 0.673
+        },
+        {
+          "source_file": "Office_order_Code_of_Conduct_405.pdf",
+          "page": 1,
+          "institute": "IIT Kanpur",
+          "similarity": 0.5842
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 63,
+          "institute": "IIT Ropar",
+          "similarity": 0.5546
+        },
+        {
+          "source_file": "Office_order_Code_of_Conduct_405.pdf",
+          "page": 1,
+          "institute": "IIT Kanpur",
+          "similarity": 0.5052
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 53,
+          "institute": "IIT Ropar",
+          "similarity": 0.4901
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "answerable",
+      "institute": "IIT Kanpur",
+      "question": "At IIT Kanpur, are students allowed to share calculators during an examination?",
+      "expected_source": "Office_order_Code_of_Conduct_405.pdf",
+      "expected_page": 1,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model answer correctly states that sharing calculators during a test is not permitted at IIT Kanpur, matching the reference answer.",
+      "refused": false,
+      "answer": "At IIT Kanpur, sharing calculators during a test is not permitted (Source: Office_order_Code_of_Conduct_405.pdf, p.1).",
+      "retrieved": [
+        {
+          "source_file": "Office_order_Code_of_Conduct_405.pdf",
+          "page": 1,
+          "institute": "IIT Kanpur",
+          "similarity": 0.572
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 53,
+          "institute": "IIT Ropar",
+          "similarity": 0.5427
+        },
+        {
+          "source_file": "Office_order_Code_of_Conduct_405.pdf",
+          "page": 1,
+          "institute": "IIT Kanpur",
+          "similarity": 0.5395
+        },
+        {
+          "source_file": "Office_order_Code_of_Conduct_405.pdf",
+          "page": 1,
+          "institute": "IIT Kanpur",
+          "similarity": 0.4646
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 27,
+          "institute": "IIT Bombay",
+          "similarity": 0.4519
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "answerable",
+      "institute": "IIT Madras",
+      "question": "In the IIT Madras SLC Rulebook, how far in advance must the SLC Speaker inform Legislators of an SLC meeting, and what happens if they are not?",
+      "expected_source": "SLC Rulebook (2).pdf",
+      "expected_page": 3,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model accurately states both the one-week advance notice requirement and the consequence that a failure to do so requires a simple majority approval or else the meeting is null and void.",
+      "refused": false,
+      "answer": "The SLC Speaker must inform Legislators of an SLC meeting at least a week in advance (Source: SLC Rulebook (2).pdf, p.3). In case the Legislators are not informed a week in advance, the so-convened meeting must be approved through a simple majority, failing which the meeting shall automatically be considered Null and Void (Source: SLC Rulebook (2).pdf, p.3).",
+      "retrieved": [
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 3,
+          "institute": "IIT Madras",
+          "similarity": 0.7546
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 4,
+          "institute": "IIT Madras",
+          "similarity": 0.7085
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 3,
+          "institute": "IIT Madras",
+          "similarity": 0.6792
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 5,
+          "institute": "IIT Madras",
+          "similarity": 0.6653
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 2,
+          "institute": "IIT Madras",
+          "similarity": 0.6571
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "answerable",
+      "institute": "IIT Madras",
+      "question": "Under the IIT Madras SLC Rulebook, when is an SLC Legislator automatically disqualified due to absenteeism?",
+      "expected_source": "SLC Rulebook (2).pdf",
+      "expected_page": 4,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model answer accurately captures the absenteeism threshold of more than 50% using the ceiling function as stated in the reference answer.",
+      "refused": false,
+      "answer": "An SLC Legislator automatically stands disqualified if they remain absent for more than 50% of the meetings, with the integer value to be determined by the ceiling function (Source: SLC Rulebook (2).pdf, p.4).",
+      "retrieved": [
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 4,
+          "institute": "IIT Madras",
+          "similarity": 0.6455
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 4,
+          "institute": "IIT Madras",
+          "similarity": 0.6112
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 12,
+          "institute": "IIT Madras",
+          "similarity": 0.5659
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 5,
+          "institute": "IIT Madras",
+          "similarity": 0.5206
+        },
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 12,
+          "institute": "IIT Madras",
+          "similarity": 0.4914
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "answerable",
+      "institute": "IIT Madras",
+      "question": "At IIT Madras, how many members of the General Student Body (GSB) must sign a memorandum to initiate an SLC referendum, and within how many hours must the Speaker conduct it?",
+      "expected_source": "SLC Rulebook (2).pdf",
+      "expected_page": 5,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model answer correctly states that more than 500 members of the GSB must sign the memorandum and that the Speaker must conduct the referendum within 48 hours.",
+      "refused": false,
+      "answer": "To initiate an SLC referendum at IIT Madras, more than 500 members of the GSB must ask for it through a signed memorandum addressed to the Speaker (Source: SLC Rulebook (2).pdf, p.5). The Speaker must conduct the referendum within 48 hours of receiving the memorandum (Source: SLC Rulebook (2).pdf, p.5).",
+      "retrieved": [
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 5,
+          "institute": "IIT Madras",
+          "similarity": 0.712
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 3,
+          "institute": "IIT Madras",
+          "similarity": 0.6668
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 12,
+          "institute": "IIT Madras",
+          "similarity": 0.5837
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 4,
+          "institute": "IIT Madras",
+          "similarity": 0.5831
+        },
+        {
+          "source_file": "SLC Rulebook (2).pdf",
+          "page": 5,
+          "institute": "IIT Madras",
+          "similarity": 0.568
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "answerable",
+      "institute": "IIT Madras",
+      "question": "What are the CGPA and grade eligibility criteria for heads and core members of the Placement & Internship Cell at IIT Madras?",
+      "expected_source": "Academic Affairs Secretary.pdf",
+      "expected_page": 9,
+      "retrieval_rank": 2,
+      "retrieval_hit": true,
+      "citation_ok": false,
+      "answer_correct": true,
+      "judge_reason": "The model answer correctly captures the CGPA requirement, eligible programs, and the 'U' or 'W' grade restrictions as specified in the reference answer.",
+      "refused": false,
+      "answer": "The eligibility criteria for heads and core members at IIT Madras are as follows:\n* The applicant's CGPA must equal or exceed 6.50 at the date of applying (for B. Tech., DD, M. Tech., MA, MBA, and M.Sc. students) (Source: Academic Affairs Secretary.pdf, p.15).\n* The applicant should not have \"U\" or \"W\" grades in their grade card (Source: Academic Affairs Secretary.pdf, p.15).",
+      "retrieved": [
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 15,
+          "institute": "IIT Madras",
+          "similarity": 0.7739
+        },
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 9,
+          "institute": "IIT Madras",
+          "similarity": 0.772
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 17,
+          "institute": "IIT Ropar",
+          "similarity": 0.657
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 42,
+          "institute": "IIT Bombay",
+          "similarity": 0.6422
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 67,
+          "institute": "IIT Ropar",
+          "similarity": 0.6402
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "answerable",
+      "institute": "IIT Madras",
+      "question": "At IIT Madras, within how many hours must the Academic Affairs Secretary constitute an investigation committee after receiving a disciplinary complaint against a Career Development Cell (CDC) member?",
+      "expected_source": "Academic Affairs Secretary.pdf",
+      "expected_page": 16,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model answer correctly states that the committee must be constituted within 48 hours of receiving the complaint, matching the reference answer.",
+      "refused": false,
+      "answer": "At IIT Madras, upon receiving a disciplinary complaint against a selected member of the Career Development Cell (CDC) team, the Academic Affairs Secretary must constitute a committee within 48 hours of receipt of the complaint (Source: Academic Affairs Secretary.pdf, p.16).",
+      "retrieved": [
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 16,
+          "institute": "IIT Madras",
+          "similarity": 0.6392
+        },
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 16,
+          "institute": "IIT Madras",
+          "similarity": 0.6202
+        },
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 13,
+          "institute": "IIT Madras",
+          "similarity": 0.594
+        },
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 10,
+          "institute": "IIT Madras",
+          "similarity": 0.5909
+        },
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 4,
+          "institute": "IIT Madras",
+          "similarity": 0.578
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "answerable",
+      "institute": "IIT Madras",
+      "question": "Which students are the primary target of the Department Academic Mentorship Program (DAMP) at IIT Madras?",
+      "expected_source": "Academic Affairs Secretary.pdf",
+      "expected_page": 17,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model accurately identifies second-year and third-year dual degree students as the primary target of DAMP at IIT Madras.",
+      "refused": false,
+      "answer": "The primary target for the Department Academic Mentorship Program (DAMP) at IIT Madras is second-year and third-year dual degree students (Source: Academic Affairs Secretary.pdf, p.17).",
+      "retrieved": [
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 17,
+          "institute": "IIT Madras",
+          "similarity": 0.6905
+        },
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 4,
+          "institute": "IIT Madras",
+          "similarity": 0.6312
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 6,
+          "institute": "IIT Bombay",
+          "similarity": 0.6051
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 78,
+          "institute": "IIT Ropar",
+          "similarity": 0.6033
+        },
+        {
+          "source_file": "Academic Affairs Secretary.pdf",
+          "page": 18,
+          "institute": "IIT Madras",
+          "similarity": 0.5596
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "answerable",
+      "institute": "IIT Ropar",
+      "question": "At IIT Ropar, what is the late registration fine for registering 1st to 2nd day after the registration date, and what is the fine after the Last Day of Late Registration?",
+      "expected_source": "Handbook of Information AY 2025-26.pdf",
+      "expected_page": 13,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model accurately provides both late registration fine amounts specified in the reference answer.",
+      "refused": false,
+      "answer": "At IIT Ropar, the late registration fines are as follows:\n- For registering from the 1st to the 2nd day after the registration date, the fine is Rs. 1000/- (Source: Handbook of Information AY 2025-26.pdf, p.13).\n- After the Last Day of Late Registration, the fine is Rs. 5000/- (Source: Handbook of Information AY 2025-26.pdf, p.13).",
+      "retrieved": [
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 13,
+          "institute": "IIT Ropar",
+          "similarity": 0.6247
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 13,
+          "institute": "IIT Ropar",
+          "similarity": 0.5769
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 56,
+          "institute": "IIT Ropar",
+          "similarity": 0.5373
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 12,
+          "institute": "IIT Ropar",
+          "similarity": 0.5143
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 12,
+          "institute": "IIT Ropar",
+          "similarity": 0.5131
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "answerable",
+      "institute": "IIT Ropar",
+      "question": "What is the minimum attendance percentage required at IIT Ropar, and what grade may a course coordinator award if a student falls below it?",
+      "expected_source": "Handbook of Information AY 2025-26.pdf",
+      "expected_page": 14,
+      "retrieval_rank": 2,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model accurately provides both the minimum attendance percentage (75%) and the specific grade ('F') that the course coordinator may award.",
+      "refused": false,
+      "answer": "At IIT Ropar, the minimum attendance requirement is 75% of the classes actually held (accounting for lectures, tutorials, and practical classes taken together). If a student has less than 75% attendance in a course during the semester, the course coordinator may award an 'F' grade in that course irrespective of the student's performance in the tests (Source: Handbook of Information AY 2025-26.pdf, p.14).",
+      "retrieved": [
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 19,
+          "institute": "IIT Bombay",
+          "similarity": 0.6196
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 14,
+          "institute": "IIT Ropar",
+          "similarity": 0.6175
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 61,
+          "institute": "IIT Ropar",
+          "similarity": 0.6055
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 3,
+          "institute": "IIT Ropar",
+          "similarity": 0.5856
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 24,
+          "institute": "IIT Bombay",
+          "similarity": 0.5824
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "answerable",
+      "institute": "IIT Ropar",
+      "question": "What are the minimum CGPA and earned credit requirements for first-year branch change at IIT Ropar for GE/OBC and SC/ST/PD students?",
+      "expected_source": "Handbook of Information AY 2025-26.pdf",
+      "expected_page": 15,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model accurately provides the minimum CGPA and earned credit requirements for both categories as stated in the reference answer.",
+      "refused": false,
+      "answer": "At IIT Ropar, the criteria for applying for a change of branch at the end of the first year are as follows:\n\n* **CGPA requirements:**\n  * GE/OBC category student: 7.50 or greater (Source: Handbook of Information AY 2025-26.pdf, p.15).\n  * SC/ST/PD category student: 6.50 or greater (Source: Handbook of Information AY 2025-26.pdf, p.15).\n* **Earned credit requirements:**\n  * Earned credits at the end of the first academic session must be 36 credits or more (Source: Handbook of Information AY 2025-26.pdf, p.15).",
+      "retrieved": [
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 15,
+          "institute": "IIT Ropar",
+          "similarity": 0.6688
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 17,
+          "institute": "IIT Ropar",
+          "similarity": 0.6599
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 3,
+          "institute": "IIT Ropar",
+          "similarity": 0.6301
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 15,
+          "institute": "IIT Ropar",
+          "similarity": 0.6022
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 34,
+          "institute": "IIT Bombay",
+          "similarity": 0.5991
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "answerable",
+      "institute": "IIT Ropar",
+      "question": "At IIT Ropar, what is the monthly value and parental income limit for the Institute Merit-cum-Means (MCM) scholarship?",
+      "expected_source": "Handbook of Information AY 2025-26.pdf",
+      "expected_page": 67,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model accurately provides both the monthly value of the MCM scholarship (Rs. 1000 per month) and the parental income limit (Rs. 4.5 lacs per annum) matching the reference answer.",
+      "refused": false,
+      "answer": "At IIT Ropar, the present value of the Merit-cum-Means (MCM) scholarship is Rs. 1000 per month for general category students (Source: Handbook of Information AY 2025-26.pdf, p.67). On the criterion of means, students are eligible if their parents have a gross yearly income up to Rs. 4.5 lacs per annum (Source: Handbook of Information AY 2025-26.pdf, p.67).",
+      "retrieved": [
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 67,
+          "institute": "IIT Ropar",
+          "similarity": 0.7027
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 67,
+          "institute": "IIT Ropar",
+          "similarity": 0.67
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 68,
+          "institute": "IIT Ropar",
+          "similarity": 0.6525
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 61,
+          "institute": "IIT Ropar",
+          "similarity": 0.6365
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 68,
+          "institute": "IIT Ropar",
+          "similarity": 0.6241
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "answerable",
+      "institute": "IIT Bombay",
+      "question": "At IIT Bombay, what happens if a student misses one of the first three lectures of a course?",
+      "expected_source": "UG_RULE_BOOK.pdf",
+      "expected_page": 23,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model accurately captures the rule that students missing one of the first three lectures are liable to be deregistered.",
+      "refused": false,
+      "answer": "At IIT Bombay, students who miss even a single lecture from among the first three lectures of a course are liable to have themselves deregistered from the corresponding course (Source: UG_RULE_BOOK.pdf, p.23).",
+      "retrieved": [
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 23,
+          "institute": "IIT Bombay",
+          "similarity": 0.5926
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 23,
+          "institute": "IIT Bombay",
+          "similarity": 0.5536
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 29,
+          "institute": "IIT Bombay",
+          "similarity": 0.539
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 14,
+          "institute": "IIT Ropar",
+          "similarity": 0.5146
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 14,
+          "institute": "IIT Ropar",
+          "similarity": 0.5053
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "answerable",
+      "institute": "IIT Bombay",
+      "question": "For how long are evaluated answer scripts retained by the Instructor or Departmental Office at IIT Bombay?",
+      "expected_source": "UG_RULE_BOOK.pdf",
+      "expected_page": 32,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model answer accurately states the retention period as one semester, matching the reference answer.",
+      "refused": false,
+      "answer": "Evaluated answer scripts are preserved by the Instructor or Departmental Office for one semester (Source: UG_RULE_BOOK.pdf, p.32).",
+      "retrieved": [
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 32,
+          "institute": "IIT Bombay",
+          "similarity": 0.7227
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 5,
+          "institute": "IIT Bombay",
+          "similarity": 0.513
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 27,
+          "institute": "IIT Bombay",
+          "similarity": 0.5042
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 4,
+          "institute": "IIT Ropar",
+          "similarity": 0.4932
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 29,
+          "institute": "IIT Bombay",
+          "similarity": 0.4893
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "answerable",
+      "institute": "IIT Bombay",
+      "question": "At IIT Bombay, how much compensatory time is given to PwD students using a scribe, and how much additional time is allowed for benchmark disability candidates not using a scribe in a 3-hour exam?",
+      "expected_source": "UG_RULE_BOOK.pdf",
+      "expected_page": 33,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model accurately states both the compensatory time for PwD students using a scribe and the additional time for candidates not using a scribe as specified in the reference answer.",
+      "refused": false,
+      "answer": "At IIT Bombay, for PwD students who are allowed the use of a scribe/reader/lab assistant, the compensatory time will not be less than 20 minutes per hour of examination (Source: UG_RULE_BOOK.pdf, p.33). \n\nFor candidates with a benchmark disability not availing the facility of a scribe, an additional time of a minimum of one hour is allowed for an examination of 3 hours duration (Source: UG_RULE_BOOK.pdf, p.33).",
+      "retrieved": [
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 33,
+          "institute": "IIT Bombay",
+          "similarity": 0.7653
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 29,
+          "institute": "IIT Bombay",
+          "similarity": 0.5388
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 5,
+          "institute": "IIT Bombay",
+          "similarity": 0.5351
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 33,
+          "institute": "IIT Bombay",
+          "similarity": 0.5229
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 32,
+          "institute": "IIT Bombay",
+          "similarity": 0.4953
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "answerable",
+      "institute": "IIT Bombay",
+      "question": "Has IIT Bombay eliminated branch change into JoSAA-administered branches, and from which JEE (Advanced) admission year onwards does this apply?",
+      "expected_source": "UG_RULE_BOOK.pdf",
+      "expected_page": 34,
+      "retrieval_rank": 1,
+      "retrieval_hit": true,
+      "citation_ok": true,
+      "answer_correct": true,
+      "judge_reason": "The model accurately confirms that IIT Bombay eliminated branch change into JoSAA-administered branches for students admitted from JEE (Advanced) 2023 onwards.",
+      "refused": false,
+      "answer": "Yes, IIT Bombay has eliminated branch change into any of the JoSAA-administered branches for students admitted through JEE (Advanced) 2023 onwards (Source: UG_RULE_BOOK.pdf, p.34).",
+      "retrieved": [
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 34,
+          "institute": "IIT Bombay",
+          "similarity": 0.6283
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 15,
+          "institute": "IIT Ropar",
+          "similarity": 0.5762
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 6,
+          "institute": "IIT Bombay",
+          "similarity": 0.5675
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 29,
+          "institute": "IIT Bombay",
+          "similarity": 0.5106
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 6,
+          "institute": "IIT Bombay",
+          "similarity": 0.5032
+        }
+      ]
+    },
+    {
+      "id": "t01",
+      "type": "unanswerable",
+      "institute": "None",
+      "question": "What is the minimum attendance percentage required for B.Tech. students at IIT Kharagpur?",
+      "refused": true,
+      "answer": "I could not find this information in the provided IIT documents.",
+      "retrieved": [
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 14,
+          "institute": "IIT Ropar",
+          "similarity": 0.5855
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 42,
+          "institute": "IIT Bombay",
+          "similarity": 0.5845
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 61,
+          "institute": "IIT Ropar",
+          "similarity": 0.5834
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 3,
+          "institute": "IIT Ropar",
+          "similarity": 0.5834
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 19,
+          "institute": "IIT Bombay",
+          "similarity": 0.5755
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "type": "unanswerable",
+      "institute": "IIT Ropar",
+      "question": "What is the daily fine for overdue library books at IIT Ropar's Nalanda Library?",
+      "refused": true,
+      "answer": "I could not find this information in the provided IIT documents.",
+      "retrieved": [
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 70,
+          "institute": "IIT Ropar",
+          "similarity": 0.4836
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 4,
+          "institute": "IIT Ropar",
+          "similarity": 0.4312
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 61,
+          "institute": "IIT Ropar",
+          "similarity": 0.4119
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 56,
+          "institute": "IIT Ropar",
+          "similarity": 0.3949
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 82,
+          "institute": "IIT Ropar",
+          "similarity": 0.3925
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "type": "unanswerable",
+      "institute": "IIT Bombay",
+      "question": "What is the official punishment for ragging at IIT Bombay according to its UG Rule Book?",
+      "refused": true,
+      "answer": "I could not find this information in the provided IIT documents.",
+      "retrieved": [
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 85,
+          "institute": "IIT Ropar",
+          "similarity": 0.6648
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 81,
+          "institute": "IIT Ropar",
+          "similarity": 0.6066
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 86,
+          "institute": "IIT Ropar",
+          "similarity": 0.5953
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 76,
+          "institute": "IIT Ropar",
+          "similarity": 0.5942
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 76,
+          "institute": "IIT Ropar",
+          "similarity": 0.5636
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "type": "unanswerable",
+      "institute": "IIT Kanpur",
+      "question": "What are the hostel Wi-Fi usage limits and hostel curfew timings for undergraduate students at IIT Kanpur?",
+      "refused": true,
+      "answer": "I could not find this information in the provided IIT documents.",
+      "retrieved": [
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 19,
+          "institute": "IIT Ropar",
+          "similarity": 0.5036
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 71,
+          "institute": "IIT Ropar",
+          "similarity": 0.4925
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 77,
+          "institute": "IIT Ropar",
+          "similarity": 0.457
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 6,
+          "institute": "IIT Bombay",
+          "similarity": 0.4568
+        },
+        {
+          "source_file": "UG_RULE_BOOK.pdf",
+          "page": 19,
+          "institute": "IIT Bombay",
+          "similarity": 0.4542
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "type": "unanswerable",
+      "institute": "IIT Madras",
+      "question": "How much monthly mess rebate can an IIT Madras student claim during winter vacation?",
+      "refused": true,
+      "answer": "I could not find this information in the provided IIT documents.",
+      "retrieved": [
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 56,
+          "institute": "IIT Ropar",
+          "similarity": 0.5064
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 61,
+          "institute": "IIT Ropar",
+          "similarity": 0.5055
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 68,
+          "institute": "IIT Ropar",
+          "similarity": 0.502
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 56,
+          "institute": "IIT Ropar",
+          "similarity": 0.4874
+        },
+        {
+          "source_file": "Handbook of Information AY 2025-26.pdf",
+          "page": 68,
+          "institute": "IIT Ropar",
+          "similarity": 0.468
+        }
+      ]
+    }
+  ]
+}

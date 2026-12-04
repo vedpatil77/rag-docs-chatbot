@@ -50,7 +50,12 @@ def clean_page_text(text: str) -> str:
             continue
 
         # Strip recurring PDF navigation/header boilerplate.
-        if line in {"Move to Index", "IIT ROPAR // www.iitrpr.ac.in"}:
+        line = re.sub(
+            r"^IIT ROPAR // www\.iitrpr\.ac\.in(?:\s+Page\s+\d{1,3})?\s*",
+            "",
+            line,
+        ).strip()
+        if not line or line in {"Move to Index"}:
             continue
         if re.fullmatch(r"(?:Page\s+)?\d{1,3}", line):
             continue

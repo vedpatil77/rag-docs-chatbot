@@ -2,6 +2,8 @@
 
 A Retrieval-Augmented Generation (RAG) chatbot that answers student questions strictly from official IIT rulebooks and handbooks, cites the exact source PDF and page number for every claim, and refuses instead of guessing when information is missing.
 
+**Live Demo:** https://rag-docs-chatbot-5mwrfdshwecsw3u4kfzuqg.streamlit.app/
+
 ![IIT Rules & Handbooks Chatbot Demo](assets/demo.png)
 
 ---

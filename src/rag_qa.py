@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 
 from retrieve import VALID_INSTITUTES, retrieve
 
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 REFUSAL_TEXT = "I could not find this information in the provided IIT documents."
 
 SYSTEM_INSTRUCTION = f"""You are an academic rules assistant for IIT handbooks and rulebooks.

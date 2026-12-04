@@ -1,6 +1,15 @@
 import json
 import os
+import sqlite3
 import sys
+
+# Ensure ChromaDB >= 3.35.0 SQLite requirement is met on older Linux containers (e.g. Streamlit Cloud).
+if sys.platform != "win32" and sqlite3.sqlite_version_info < (3, 35, 0):
+    try:
+        __import__("pysqlite3")
+        sys.modules["sqlite3"] = sys.modules.pop("pysqlite3")
+    except ImportError:
+        pass
 
 import streamlit as st
 
@@ -43,7 +52,7 @@ def sync_api_key_from_secrets() -> None:
 @st.cache_resource(show_spinner="Loading vector database...")
 def load_vector_collection():
     """Load the persisted ChromaDB collection, rebuilding it if missing (e.g. fresh deploy)."""
-    if not os.path.exists(CHROMA_DIR):
+    if not os.path.exists(os.path.join(CHROMA_DIR, "chroma.sqlite3")):
         if not os.path.exists(CHUNKS_PATH):
             chunks = build_chunks()
             os.makedirs(os.path.dirname(CHUNKS_PATH), exist_ok=True)
